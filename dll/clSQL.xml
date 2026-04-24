@@ -1,0 +1,340 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+clSQL
+</name>
+</assembly>
+<members>
+<member name="T:Erp.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.btn_delete_button_error">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.btn_ok_button">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.delete_button_error">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.mail_open_add">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.ok_button">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.warning">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Erp.clSQL.setWhereGlobal">
+ <summary>
+ Propiedad para Concatenar un WHERE a todos los comandos SQL
+ </summary>
+ <value>String</value>
+ <returns>String</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.#ctor">
+ <summary>
+ Clase SQL, utilidad para SELECT, INSERT, UPDATE, DELETE
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.#ctor(System.String,System.String)">
+ <summary>
+ Clase SQL, utilidad para SELECT, INSERT, UPDATE, DELETE
+ </summary>
+ <param name="conex">Ado|Cadena de Conección</param>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.oConexionOpen">
+ <summary>
+ Abre la conexion de SQL
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.oConexionClose">
+ <summary>
+ Cierra la conexion de SQL
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.transaccionInicia">
+ <summary>
+ Inicia la transaccion con BEGIN TRANSACTION
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.transaccionTermina">
+ <summary>
+ Termina la transaccion con COMMIT TRANSACTION
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.transaccionCancela">
+ <summary>
+ Cancela la transaccion con ROLL BACK TRANSACTION
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncRegistroExiste(System.String,System.String,System.String)">
+ <summary>
+ Retorna Verdadero si existe el registro
+ </summary>
+ <param name="Campo">Campo que se desea comparar</param>
+ <param name="tabla">Nombre de la tabla a la cual le estamos haciendo la consulta</param>
+ <param name="Where">Condicion que deve de cumplir</param>
+ <returns>Boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSelect(System.String)">
+ <summary>
+ Retorna un DataTable de la consulta enviada
+ </summary>
+ <param name="sql">Cadena con sentencia SQL</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncRetornaScopIdentity">
+ <summary>
+ Retorna el ultimo ID de la tabla modificada
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSelect(System.String,System.String)">
+ <summary>
+ Retorna un DataTable de la consulta enviada
+ </summary>
+ <param name="Campos">Todos los campos que deseamos recuparar de nuestra tabla</param>
+ <param name="tabla">Nombre de la tabla a la cual le estamos haciendo un SELECT</param>
+ <returns>Datatable</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSelect(System.String,System.String,System.String)">
+ <summary>
+ Retorna un DataTable de la consulta enviada
+ </summary>
+ <param name="Campos">Todos los campos que deseamos recuparar de nuestra tabla</param>
+ <param name="tabla">Nombre de la tabla a la cual le estamos haciendo un SELECT</param>
+ <param name="Where">Condicion para el SELECT</param>
+ <returns>DataTable</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSelect(System.String,System.String,System.String,System.String)">
+ <summary>
+ Retorna un DataTable de la consulta enviada
+ </summary>
+ <param name="Campos">Todos los campos que deseamos recuparar de nuestra tabla</param>
+ <param name="tabla">Nombre de la tabla a la cual le estamos haciendo un SELECT</param>
+ <param name="Where">Condicion para el SELECT</param>
+ <param name="orderBy">Especificamos los campos que queres ordenar</param>
+ <returns>DataTable</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncInsert(System.String,System.String,System.String,Erp.clSQL.opcion)">
+ <summary>
+ Inserta un registro en el SQL
+ </summary>
+ <param name="tabla">Nombre de la tabla a insertar el registro</param>
+ <param name="campos">Listado de campos separados por comas</param>
+ <param name="valores">Listado de valores para cada campo separados por comas</param>
+ <param name="ShowMensaje">Muestra mensaje: SI|NO</param>
+ <returns>boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncObtieneDato(System.String,System.String,System.String)">
+ <summary>
+ Funcion que retornar un valor de la base de datos
+ </summary>
+ <param name="tabla">Nombre de la tabla a Seleccionar el registro</param>
+ <param name="campo">campo de donde se desea tener el valor</param>
+ <param name="Where">Condicion para el SELECT</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncInsertDetalle(Erp.clSQL.opcion)">
+ <summary>
+ Inserta un registro en el SQL
+ </summary>
+ <param name="ShowMensaje">Muestra mensaje: SI|NO</param>
+ <returns>boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncUpdateDetalle(Erp.clSQL.opcion)">
+ <summary>
+ Inserta un registro en el SQL
+ </summary>
+ <param name="ShowMensaje">Muestra mensaje: SI|NO</param>
+ <returns>boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSqlInsertDetalle(System.String,System.String,System.String,Erp.clSQL.opcion)">
+ <summary>
+ Funcion que concatena todos los insert para luego enviarlos juntos
+ </summary>
+ <param name="tabla">Nombre de tabla SQL</param>
+ <param name="campos">Campos a insertar</param>
+ <param name="valores">Valores de los campos</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSqlUpdateDetalle(System.String,System.String,System.String,System.Int32)">
+ <summary>
+ Funcion que concatena todos los insert para luego enviarlos juntos
+ </summary>
+ <param name="tabla">Nombre de tabla SQL</param>
+ <param name="valores">Valores de los campos</param>
+ <param name="Where">Condicion del Update</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncUpdate(System.String,System.String,System.String,System.Int32,Erp.clSQL.opcion)">
+ <summary>
+ Actualiza uno o varios registros
+ </summary>
+ <param name="tabla">Nombre de la tabla a actualizar el registro</param>
+ <param name="campoValores">Campos de tabla con sus valores: ej. "campo1 = valor1"</param>
+ <param name="where">Condicion WHERE del UPDATE</param>
+ <param name="ShowMensaje">Muestra mensaje: SI|NO</param>
+ <returns>boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncDelete(System.String,System.String,Erp.clSQL.opcion)">
+ <summary>
+ Metodo para Eliminar un registro
+ </summary>
+ <param name="tabla">Nombre de la tabla</param>
+ <param name="where">Condicion para eliminar los registros</param>
+ <param name="ShowMensaje">Muestra mensaje: ej. SI|NO</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.Mensaje(System.String)">
+ <summary>
+ Metodo para manejo de errores
+ </summary>
+ <param name="paramStrMensaje">Mensaje a mostrar</param>
+ <remarks></remarks>se
+</member>
+<member name="M:Erp.clSQL.Mensaje(System.String,Erp.clSQL.opcion)">
+ <summary>
+ Metodo para manejo de Advertencias
+ </summary>
+ <param name="paramStrMensaje">Mensaje a mostrar</param>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.Mensaje(System.Exception)">
+ <summary>
+ Metodo para manejo de errores
+ </summary>
+ <param name="paramExep">Objeto Exception</param>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncAgregaCeros(System.String,System.Int32)">
+ <summary>
+ Funcion para Agregar Ceros a nuestra cadena
+ </summary>
+ <param name="Dato">Llave Primaria a la que le agregaremos los 0</param>
+ <param name="Longitud">El tamaño de nuestro campo en la base de dato</param>
+ <returns>String</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncGrabaImagen(System.String,System.String,System.String,System.String)">
+ <summary>
+ Funcion para grabar una imagen en la base de datos
+ </summary>
+ <param name="path">Path de donde se encuentra la imagen</param>
+ <param name="tabla">Tabla donde guardaremos la imagen</param>
+ <param name="campo">Campo de tipo VarBinary(max)</param>
+ <param name="Where">Condicion del insert donde se guardara la imagen</param>
+ <returns>Boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncSProcedure(System.String,System.String)">
+ <summary>
+ Funcion para Ejecutar un StoreProcedure
+ </summary>
+ <param name="nombreStoreProcedure">Nombre del StoreProcedure</param>
+ <param name="valores">Valores que se van a ejecutar en el StoreProcedure</param>
+ <returns>Boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncBytes2Image(System.String,System.String,System.String)">
+ <summary>
+ Funcion que retorna una imagen desde la base de datos
+ </summary>
+ <param name="tabla">Tabla donde se encuentra nuestra imagen</param>
+ <param name="campo">Campo donde se encuentra la imagen</param>
+ <param name="Where">Condicion del select donde se encuentra nuestra</param>
+ <returns>Bitmap</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.ValidarNIT(System.String)">
+ <summary>
+ Funcion para validar el numero de NIT
+ </summary>
+ <param name="Nit">NIT</param>
+ <returns>Boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncRetornaValor(System.String)">
+ <summary>
+ Función que retornar el valor de la consulta SQL
+ </summary>
+ <param name="SQl">Consulta SQL</param>
+ <returns>String</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncExecuteSql(System.String)">
+ <summary>
+ Funcion para ejecutar algun commando SQL como UPDATE INSERT
+ </summary>
+ <param name="SQL">Cadena SQL</param>
+ <returns>Boolean</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncUltimoDiaMes(System.Int32,System.Int32)">
+ <summary>
+ Funcion que retorna Ultimo dia del mes
+ </summary>
+ <param name="_Mes">Mes del cual se quiere consultar</param>
+ <param name="_anio">Año del cual se quiere consultar</param>
+ <returns>Date</returns>
+ <remarks></remarks>
+</member>
+<member name="M:Erp.clSQL.fncGetIp">
+ <summary>
+ Funcion que obtiene la IP con la que se esta conectando al servidor
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

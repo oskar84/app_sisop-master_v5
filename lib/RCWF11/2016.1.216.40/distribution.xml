@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Distribution xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2016.1.216.40</Version>
+  <Trial>false</Trial>
+  <Dependencies>
+    <Project>8736276e-15f6-4d32-ae50-2a8ce07c168e</Project>
+  </Dependencies>
+</Distribution>

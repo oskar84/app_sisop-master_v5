@@ -1,0 +1,753 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8736276E-15F6-4D32-AE50-2A8CE07C168E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Erp.My.MyApplication</StartupObject>
+    <RootNamespace>Erp</RootNamespace>
+    <AssemblyName>app_sisop</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>\\192.168.35.129\d%24\Publish App\appsisop\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://srvpg01appdb/appsisop/</InstallUrl>
+    <TargetCulture>es</TargetCulture>
+    <ProductName>Control de TI</ProductName>
+    <PublisherName>Sistemas OP</PublisherName>
+    <SuiteName>Sistemas OP</SuiteName>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>default.htm</WebPage>
+    <ApplicationRevision>79</ApplicationRevision>
+    <ApplicationVersion>1.0.1.79</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>app_sisop.xml</DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>app_sisop.xml</DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>Off</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>Off</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>221DEBC8770DF1E8D026C4F627C47FE70800BD3C</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>app_sisop_1_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>tools2.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DocumentationFile>app_sisop.xml</DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DocumentationFile>app_sisop.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42353,42354,42355</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxMSTSCLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\AxMSTSCLib.1.0.1\lib\net40\AxMSTSCLib.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="clSQL">
+      <HintPath>..\..\app_sisop-master\dll\clSQL.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=8.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.8.0.2\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.3, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.8.0.3\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.mshtml, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Synchronization, Version=2.1.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Synchronization.Data, Version=3.1.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Synchronization.Data.SqlServer, Version=3.1.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="MSTSCLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\AxMSTSCLib.1.0.1\lib\net40\MSTSCLib.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="objEncrypt">
+      <HintPath>..\..\app_sisop-master\dll\objEncrypt.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet, Version=2025.1.0.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106, processorArchitecture=MSIL">
+      <HintPath>..\packages\SSH.NET.2025.1.0\lib\net462\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Formats.Asn1, Version=8.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Formats.Asn1.8.0.2\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Telerik.WinControls, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.ChartView, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.GridView, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.PdfViewer, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.RadDock, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.RadMarkupEditor, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.RichTextEditor, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Scheduler, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.Aqua, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.Office2010Black, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.Office2013Dark, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.TelerikMetro, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.TelerikMetroBlue, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.TelerikMetroTouch, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.VisualStudio2012Dark, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.VisualStudio2012Light, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.VisualStudio2022, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.Themes.Windows8, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="Telerik.WinControls.UI, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="TelerikCommon, Version=2023.1.117.48, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accounts\frmAccessDateEnd.Designer.vb">
+      <DependentUpon>frmAccessDateEnd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAccessDateEnd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAccounts.Designer.vb">
+      <DependentUpon>frmAccounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAddAcount.Designer.vb">
+      <DependentUpon>frmAddAcount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAddAcount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAddNetwork.Designer.vb">
+      <DependentUpon>frmAddNetwork.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAddNetwork.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAddServer.Designer.vb">
+      <DependentUpon>frmAddServer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAddServer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAddServerAll.Designer.vb">
+      <DependentUpon>frmAddServerAll.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAddServerAll.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmAddServerProv.Designer.vb">
+      <DependentUpon>frmAddServerProv.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmAddServerProv.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AliasAccount.vb" />
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Reports\frmReports.Designer.vb">
+      <DependentUpon>frmReports.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmReports.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SyncDB\frmDBSync.Designer.vb">
+      <DependentUpon>frmDBSync.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SyncDB\frmDBSync.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="calendar\frmAppointment.Designer.vb">
+      <DependentUpon>frmAppointment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calendar\frmAppointment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="calendar\frmCalendarInstall.Designer.vb">
+      <DependentUpon>frmCalendarInstall.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calendar\frmCalendarInstall.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="certificados\frmCert.Designer.vb">
+      <DependentUpon>frmCert.vb</DependentUpon>
+    </Compile>
+    <Compile Include="certificados\frmCert.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="certificados\frmCertAdd.Designer.vb">
+      <DependentUpon>frmCertAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="certificados\frmCertAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RadSchuedlerLocalizationProviderES.vb" />
+    <Compile Include="clsSsh.vb" />
+    <Compile Include="frmAbout.Designer.vb">
+      <DependentUpon>frmAbout.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAbout.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmConfig.Designer.vb">
+      <DependentUpon>frmConfig.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmConfig.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmlogin.Designer.vb">
+      <DependentUpon>frmlogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmlogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProxy.Designer.vb">
+      <DependentUpon>frmProxy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmProxy.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="funciones.vb" />
+    <Compile Include="RadSchuedlerNavLocalizationProviderES.vb" />
+    <Compile Include="RemoteDesktop\clRDP.vb" />
+    <Compile Include="RemoteDesktop\frmRPDAdm.Designer.vb">
+      <DependentUpon>frmRPDAdm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RemoteDesktop\frmRPDAdm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RemoteDesktop\frmTerminalServer.Designer.vb">
+      <DependentUpon>frmTerminalServer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RemoteDesktop\frmTerminalServer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RemoteDesktop\SshTerminalControl.vb" />
+    <Compile Include="Usuarios\frmWorkGroup.Designer.vb">
+      <DependentUpon>frmWorkGroup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\frmWorkGroup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Infrastuctura\frmSistemOperative.Designer.vb">
+      <DependentUpon>frmSistemOperative.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Infrastuctura\frmSistemOperative.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Infrastuctura\frmArchitecture.Designer.vb">
+      <DependentUpon>frmArchitecture.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Infrastuctura\frmArchitecture.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="MDI.Designer.vb">
+      <DependentUpon>MDI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RadGridLocalizationProviderES.vb" />
+    <Compile Include="RemoteDesktop\frmTerminalServerUndock.Designer.vb">
+      <DependentUpon>frmTerminalServerUndock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RemoteDesktop\frmTerminalServerUndock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="settings.vb" />
+    <Compile Include="Usuarios\frmchangepass.Designer.vb">
+      <DependentUpon>frmchangepass.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\frmchangepass.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmProvAccess.Designer.vb">
+      <DependentUpon>frmProvAccess.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmProvAccess.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounts\frmProvAccessAddAlter.Designer.vb">
+      <DependentUpon>frmProvAccessAddAlter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounts\frmProvAccessAddAlter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios\frmUser.Designer.vb">
+      <DependentUpon>frmUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\frmUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios\frmUsers.Designer.vb">
+      <DependentUpon>frmUsers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\frmUsers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="variables.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Accounts\frmAccessDateEnd.resx">
+      <DependentUpon>frmAccessDateEnd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAccounts.resx">
+      <DependentUpon>frmAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAddAcount.resx">
+      <DependentUpon>frmAddAcount.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAddNetwork.resx">
+      <DependentUpon>frmAddNetwork.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAddServer.resx">
+      <DependentUpon>frmAddServer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAddServerAll.resx">
+      <DependentUpon>frmAddServerAll.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmAddServerProv.resx">
+      <DependentUpon>frmAddServerProv.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmReports.resx">
+      <DependentUpon>frmReports.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SyncDB\frmDBSync.resx">
+      <DependentUpon>frmDBSync.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="calendar\frmAppointment.resx">
+      <DependentUpon>frmAppointment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="calendar\frmCalendarInstall.resx">
+      <DependentUpon>frmCalendarInstall.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="certificados\frmCert.resx">
+      <DependentUpon>frmCert.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="certificados\frmCertAdd.resx">
+      <DependentUpon>frmCertAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAbout.resx">
+      <DependentUpon>frmAbout.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmConfig.resx">
+      <DependentUpon>frmConfig.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmlogin.resx">
+      <DependentUpon>frmlogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProxy.resx">
+      <DependentUpon>frmProxy.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="RemoteDesktop\frmRPDAdm.resx">
+      <DependentUpon>frmRPDAdm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RemoteDesktop\frmTerminalServer.resx">
+      <DependentUpon>frmTerminalServer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\frmWorkGroup.resx">
+      <DependentUpon>frmWorkGroup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Infrastuctura\frmSistemOperative.resx">
+      <DependentUpon>frmSistemOperative.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Infrastuctura\frmArchitecture.resx">
+      <DependentUpon>frmArchitecture.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI.resx">
+      <DependentUpon>MDI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RemoteDesktop\frmTerminalServerUndock.resx">
+      <DependentUpon>frmTerminalServerUndock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\frmchangepass.resx">
+      <DependentUpon>frmchangepass.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmProvAccess.resx">
+      <DependentUpon>frmProvAccess.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounts\frmProvAccessAddAlter.resx">
+      <DependentUpon>frmProvAccessAddAlter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\frmUser.resx">
+      <DependentUpon>frmUser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\frmUsers.resx">
+      <DependentUpon>frmUsers.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Fakes\" />
+    <Folder Include="Servidores\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\delete_button_error.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\ok_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\employee_man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\16x16\settings_options16x16.png" />
+    <None Include="image\48x48\cpu_front48x48.png" />
+    <None Include="image\48x48\hard_disk48x48.png" />
+    <None Include="image\48x48\employees-repair48x48.png" />
+    <None Include="image\16x16\folder_network16x16.png" />
+    <None Include="image\16x16\console16x16.png" />
+    <None Include="image\16x16\console_accept16x16.png" />
+    <None Include="image\16x16\console_delete16x16.png" />
+    <None Include="image\20x20\refresh_update20x20.png" />
+    <None Include="image\20x20\clock20x20.png" />
+    <None Include="image\20x20\clock-delete20x20.png" />
+    <None Include="image\16x16\keyboard16x16.png" />
+    <None Include="image\16x16\clock-delete16x16.png" />
+    <None Include="image\16x16\clock16x16.png" />
+    <None Include="image\48x48\computers_connexion.png" />
+    <None Include="image\16x16\computer_network-warn16x16.png" />
+    <None Include="image\16x16\computerdisabled.png" />
+    <None Include="image\16x16\nav_blue_bottom.png" />
+    <None Include="image\16x16\nav_blue_up.png" />
+    <None Include="image\16x16\Minus.png" />
+    <None Include="image\16x16\Plus.png" />
+    <None Include="image\16x16\computer-user.png" />
+    <None Include="image\48x48\certificate.png" />
+    <None Include="image\16x16\certificate-add16x16.png" />
+    <None Include="image\16x16\certificate-delete16x16.png" />
+    <None Include="image\16x16\certificate-edit16x16.png" />
+    <None Include="image\16x16\refresh_update.png" />
+    <None Include="image\16x16\print.png" />
+    <None Include="image\48x48\calendar48x48.png" />
+    <None Include="image\16x16\ok_button16x16.png" />
+    <None Include="image\16x16\calendar_add16x16.png" />
+    <None Include="image\16x16\calendar_delete16x16.png" />
+    <None Include="image\16x16\calendar_edit16x16.png" />
+    <None Include="image\48x48\database-arrow-updown48x48.png" />
+    <None Include="image\48x48\database-update48x48.png" />
+    <Content Include="DataFiles\SyncDB.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DataFiles\SyncDB_log.ldf">
+      <DependentUpon>SyncDB.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tools2.ico" />
+    <None Include="image\toolbox.png" />
+    <None Include="image\datacentro.jpg" />
+    <None Include="image\16x16\company-delete216x16.png" />
+    <None Include="image\16x16\company-edit16x16.png" />
+    <None Include="image\16x16\employee_man-lock16x16.png" />
+    <None Include="image\16x16\employee_man-unlock16x16.png" />
+    <None Include="image\16x16\employee_man-key16x16.png" />
+    <None Include="image\48x48\computer-user48x48.png" />
+    <None Include="image\16x16\user_id-add16x16.png" />
+    <None Include="image\48x48\computer-add.png" />
+    <None Include="image\16x16\add_button16x16.png" />
+    <None Include="image\16x16\remove_button16x16.png" />
+    <None Include="image\16x16\save16x16.png" />
+    <None Include="image\48x48\alert48x48.png" />
+    <None Include="image\16x16\zoom16x16.png" />
+    <None Include="image\16x16\screens16x16.png" />
+    <None Include="image\16x16\full_screen_216x16.png" />
+    <None Include="image\16x16\full_screen16x16.png" />
+    <Content Include="dll\mstscax.dll" />
+    <None Include="image\16x16\delete_button_error16x16.png" />
+    <None Include="image\48x48\employees48s48.png" />
+    <None Include="image\48x48\employee_man48x48.png" />
+    <None Include="image\16x16\computer_network-remove16x16.png" />
+    <None Include="image\16x16\database-search16x16.png" />
+    <Content Include="icon\logo2.ico" />
+    <Content Include="icon\logo3.ico" />
+    <Content Include="icon\toolbox.ico" />
+    <Content Include="icon\warning.ico" />
+    <Content Include="image\16x16\employee_man-update16x16.png" />
+    <None Include="image\logo2.png" />
+    <None Include="image\startmenu.png" />
+    <None Include="image\20x20\close_window20x20.png" />
+    <None Include="image\20x20\info20x20.png" />
+    <None Include="image\20x20\key-employee20x20.png" />
+    <Content Include="RemoteDesktop\image\20x20\computer_active.png" />
+    <Content Include="RemoteDesktop\image\20x20\computer_network-user.png" />
+    <Content Include="RemoteDesktop\image\20x20\computer_off.png" />
+    <None Include="image\16x16\ip-add16x16.png" />
+    <None Include="image\16x16\ip-delete16x16.png" />
+    <None Include="image\16x16\ip-edit16x16.png" />
+    <None Include="image\16x16\employee_man-add16x16.png" />
+    <None Include="image\16x16\employee_man-delet16x16e.png" />
+    <None Include="image\16x16\employee_man-edit16x16.png" />
+    <None Include="image\16x16\eye16x16.png" />
+    <None Include="image\16x16\eyeopen16x16.png" />
+    <None Include="image\16x16\computer_network_green16x16.png" />
+    <None Include="image\16x16\computer_network-delete216x16.png" />
+    <None Include="image\16x16\computer_network-ok216x16.png" />
+    <None Include="image\16x16\computers_network16x16.png" />
+    <None Include="image\16x16\employee_man_disable16x16.png" />
+    <None Include="image\16x16\employee_man16x16.png" />
+    <None Include="image\16x16\ip_disable16x16.png" />
+    <None Include="image\16x16\ip16x16.png" />
+    <None Include="image\16x16\screen-update16x16.png" />
+    <None Include="image\16x16\company-add16x16.png" />
+    <Content Include="image\16x16\search16x16.png" />
+    <Content Include="image\16x16\server-add16x16.png" />
+    <Content Include="image\16x16\server-edit16x16.png" />
+    <None Include="image\16x16\server_disable16x16.png" />
+    <None Include="image\16x16\server16x16.png" />
+    <Content Include="image\16x16\server_network-delete16x16.png" />
+    <None Include="image\48x48\server-add48x48.png" />
+    <None Include="image\48x48\employee_man-add48x48.png" />
+    <None Include="image\48x48\ip-add48x48.png" />
+    <None Include="image\48x48\server-user48x48.png" />
+    <None Include="image\48x48\key-employee48x48.png" />
+    <Content Include="RemoteDesktop\image\20x20\computers_connexion.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.SqlLocalDB.15.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2019 Express LocalDB</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="SAP.CrystalReports14.NET.2.0">
+      <Visible>False</Visible>
+      <ProductName>SAP Crystal Reports Runtime Engine for .NET Framework</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="SyncSDK">
+      <Visible>False</Visible>
+      <ProductName>SyncSDK</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="DataFiles\SyncDB.mdf">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="DataFiles\SyncDB_log.ldf">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

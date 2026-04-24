@@ -1,0 +1,40 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+objEncrypt
+</name>
+</assembly>
+<members>
+<member name="T:Erp.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:Erp.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:Erp.objEncrypt.Encrypt(System.String)">
+ <summary>
+ Encrypt the given string using the specified key.
+ </summary>
+ <param name="strToEncrypt">The string to be encrypted.</param>
+ <returns>The encrypted string.</returns>
+</member>
+<member name="M:Erp.objEncrypt.Decrypt(System.String)">
+ <summary>
+ Decrypt the given string using the specified key.
+ </summary>
+ <param name="strEncrypted">The string to be decrypted.</param>
+ <returns>The decrypted string.</returns>
+</member>
+</members>
+</doc>
